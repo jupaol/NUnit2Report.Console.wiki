@@ -1,1 +1,5 @@
-Welcome to the NUnit2Report.Console wiki!
+## Welcome to the NUnit2Report.Console wiki!
+
+***
+
+## [Usage](usage)
