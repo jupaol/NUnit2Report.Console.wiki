@@ -2,7 +2,7 @@
 
 ***
 
-### [Report preview](wiki/reportpreview)
+### [Report preview](wiki/Report-preview)
 
 ### [Usage](wiki/usage)
 
