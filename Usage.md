@@ -2,7 +2,7 @@
 
 ***
 
-NUnit2Report.Console.exe
+**NUnit2Report.Console.exe**
 
 ## Options
 
