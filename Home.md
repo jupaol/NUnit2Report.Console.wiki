@@ -2,4 +2,4 @@
 
 ***
 
-## [Usage](usage)
+## [Usage](wiki/usage)
