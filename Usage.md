@@ -2,6 +2,8 @@
 
 ***
 
+NUnit2Report.Console.exe
+
 ## Options
 
 - f, frames
