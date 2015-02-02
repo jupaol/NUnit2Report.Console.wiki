@@ -2,7 +2,7 @@
 
 ***
 
-![Preview](http://github.com/jupaol/NUnit2Report.Console/raw/master/ReportPreview/ReportPreview01.png)
+!(http://github.com/jupaol/NUnit2Report.Console/raw/master/ReportPreview/ReportPreview01.png)
 
 ***
 
